@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+  <node pkg="realsense2_camera" exec="realsense2_camera_node" args="--ros-args --log-level info" />
+  <node pkg="apriltag_ros" exec="apriltag_node" args="--ros-args --log-level info">
+    <remap from="image_rect" to="/camera/camera/color/image_raw"/>
+    <remap from="camera_info" to="/camera/camera/color/camera_info"/>
+  </node>
+</launch>
