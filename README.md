@@ -1,15 +1,19 @@
-## Inventory Management Robot
+# Inventory Management Robot
 
-# Hardware
+## Hardware
  - Intel RealSense D345i Camera
  - Nvidia Jetson Orin Nano
 
-# Dependencies
+## Dependencies
 Install these using apt 
  - ros-jazzy-realsense2 [currently using Intel RealSense D435i Depth Camera]
  - ros-jazzy-apriltag 
 
-# Usage 
+## Usage 
  ``ros2 launch inventory_robot inventory_robot_launch.xml``
+
+## ToDoList
+ - [x] AprilTag Detection
+ - [ ] Create yolon11 then extract relevant object detections  
 
 
